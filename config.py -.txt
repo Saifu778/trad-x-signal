@@ -1,0 +1,59 @@
+import os
+from datetime import datetime
+
+class Config:
+    # Telegram Configuration
+    TELEGRAM_BOT_TOKEN = "7119805696:AAGIUp_ezQ9Z2px4FbkuMQuj-f4dAn_RioU"
+    TELEGRAM_CHANNEL_ID = "@dftesttr44bot"
+    ADMIN_IDS = [@skkking80]
+    
+    # Forex Pairs - সম্পূর্ণ ফরেক্স মার্কেট
+    FOREX_MAJORS = [
+        'EUR/USD', 'GBP/USD', 'USD/JPY', 'USD/CHF', 
+        'AUD/USD', 'USD/CAD', 'NZD/USD'
+    ]
+    
+    FOREX_MINORS = [
+        'EUR/GBP', 'EUR/JPY', 'EUR/CHF', 'EUR/AUD', 
+        'EUR/CAD', 'GBP/JPY', 'GBP/CHF', 'GBP/AUD',
+        'GBP/CAD', 'CHF/JPY', 'AUD/JPY', 'CAD/JPY',
+        'NZD/JPY', 'AUD/CAD', 'AUD/CHF', 'AUD/NZD',
+        'CAD/CHF', 'EUR/NZD', 'GBP/NZD', 'NZD/CAD',
+        'NZD/CHF'
+    ]
+    
+    FOREX_EXOTIC = [
+        'USD/HKD', 'USD/SGD', 'USD/TRY', 'USD/ZAR',
+        'USD/MXN', 'USD/SEK', 'USD/NOK', 'USD/DKK',
+        'EUR/TRY', 'EUR/SEK', 'EUR/NOK', 'EUR/DKK',
+        'GBP/TRY', 'GBP/ZAR', 'AUD/SGD', 'NZD/SGD'
+    ]
+    
+    COMMODITIES = [
+        'XAU/USD', 'XAG/USD', 'XPT/USD', 'XPD/USD',
+        'OIL/USD', 'NATURALGAS/USD', 'COPPER/USD'
+    ]
+    
+    CRYPTO = [
+        'BTC/USD', 'ETH/USD', 'BNB/USD', 'XRP/USD',
+        'ADA/USD', 'SOL/USD', 'DOT/USD', 'DOGE/USD'
+    ]
+    
+    INDICES = [
+        'US30', 'SPX500', 'NAS100', 'DJI',
+        'FTSE100', 'DAX30', 'CAC40', 'NIKKEI225'
+    ]
+    
+    # AI Configuration
+    ACCURACY_THRESHOLD = 0.95
+    MODEL_RETRAIN_HOURS = 24
+    SIGNAL_STRENGTH_THRESHOLD = 0.85
+    
+    # API Keys
+    ALPHA_VANTAGE_API = "YOUR_API_KEY"
+    OANDA_API_KEY = "YOUR_OANDA_KEY"
+    FXCM_API_KEY = "YOUR_FXCM_KEY"
+    
+    # Risk Management
+    MAX_SIGNALS_PER_DAY = 50
+    MIN_CONFIDENCE = 0.90
